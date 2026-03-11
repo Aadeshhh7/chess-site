@@ -1,0 +1,151 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0b0f1a;
+color:white;
+}
+
+header{
+background:#111827;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+color:#facc15;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:500;
+}
+
+nav a:hover{
+color:#facc15;
+}
+
+.hero{
+height:60vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(135deg,#020617,#0f172a);
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero p{
+opacity:0.8;
+}
+
+.section{
+padding:60px 10%;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:40px;
+}
+
+.leaderboard{
+max-width:800px;
+margin:auto;
+background:#111827;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+.leaderboard table{
+width:100%;
+border-collapse:collapse;
+}
+
+.leaderboard th{
+background:#facc15;
+color:black;
+padding:15px;
+}
+
+.leaderboard td{
+padding:12px;
+text-align:center;
+}
+
+.leaderboard tr:nth-child(even){
+background:#1f2937;
+}
+
+.leaderboard tr:hover{
+background:#374151;
+}
+
+.rank1{color:gold;font-weight:600}
+.rank2{color:silver;font-weight:600}
+.rank3{color:#cd7f32;font-weight:600}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px;
+}
+.instagram-section{
+text-align:center;
+padding:60px 20px;
+background:#111827;
+}
+
+.instagram-section h2{
+margin-bottom:10px;
+}
+
+.instagram-section p{
+margin-bottom:20px;
+opacity:0.8;
+}
+
+.instagram-btn{
+background:#E1306C;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:6px;
+font-weight:600;
+transition:0.3s;
+}
+
+.instagram-btn:hover{
+background:#c72d63;
+}
+.contact-text{
+text-align:center;
+max-width:600px;
+margin:0 auto;
+}
